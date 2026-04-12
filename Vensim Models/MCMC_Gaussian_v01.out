@@ -1,0 +1,176 @@
+:COMSYS After 20023 simulations
+:COMSYS Best payoff is -291.563
+:COMSYS Normally terminated optimization
+:OPTIMIZER=MCMC
+:SENSITIVITY=Off
+:MULTIPLE_START=RRandom
+:RANDOM_NUMBER=Default
+:OUTPUT_LEVEL=Off
+:TRACE=Off
+:MAX_ITERATIONS=1000
+:RESTART_MAX=0
+:PASS_LIMIT=2
+:FRACTIONAL_TOLERANCE=3e-10
+:TOLERANCE_MULTIPLIER=21
+:ABSOLUTE_TOLERANCE=1
+:SCALE_ABSOLUTE=1
+:VECTOR_POINTS=25
+:MCLIMIT=20000
+:MCJUMP=0.05
+:MCBURNIN=10000
+:MCDELTA=0.0001
+:MCTEMP=1
+:MCNCHAINS=2
+:MCUPDATEPAIRS=2
+:MCSCHEDULE=0
+:MCOUTLIER=0.05
+:MCXOVER=0.2
+:MCCOOLING=1000
+:MCINITMETHOD=3
+:MCPAYOFFTYPE=0
+:MCGAMMA=1
+:MCRECORD=0
+:MCKNN=0
+:MCEPSILON=0.01
+:MCFTEMP=1
+1120 <= Initial ND[Non,BC] = 1177.19  <= 1401.26
+198.66 <= Initial ND[Non,NBC] = 253.416  <= 297.99
+17.118 <= Initial ND[Preg,BC] = 24.2556  <= 25.677
+83.7839 <= Initial ND[Preg,NBC] = 125.202  <= 125.676
+3801.33 <= Initial NRD[Non,BC] = 4401.99  <= 4401.99
+1056.38 <= Initial NRD[Non,NBC] = 1309.6  <= 1584.57
+17.3696 <= Initial NRD[Preg,BC] = 19.5544  <= 19.5544
+83.332 <= Initial NRD[Preg,NBC] = 90.498  <= 90.498
+1462.41 <= Initial RD[Non,BC] = 1815.61  <= 2193.62
+414.732 <= Initial RD[Non,NBC] = 521.448  <= 622.097
+3.63011 <= Initial RD[Preg,BC] = 3.69922  <= 5.44516
+17.7675 <= Initial RD[Preg,NBC] = 19.5799  <= 26.6513
+597.733 <= Initial AUD[Non,BC] = 753.392  <= 896.599
+218.062 <= Initial AUD[Non,NBC] = 277.145  <= 327.093
+4.96436 <= Initial AUD[Preg,BC] = 5.83966  <= 7.44654
+24.298 <= Initial AUD[Preg,NBC] = 28.3914  <= 36.447
+464.526 <= Initial Sober NRD[Non,BC] = 464.526  <= 696.789
+217.046 <= Initial Sober NRD[Non,NBC] = 270.595  <= 325.57
+79.2893 <= Initial Sober NRD[Preg,BC] = 95.5216  <= 118.934
+372.088 <= Initial Sober NRD[Preg,NBC] = 444.86  <= 558.132
+87.0986 <= Initial Sober RD[Non,BC] = 95.293  <= 130.648
+40.6962 <= Initial Sober RD[Non,NBC] = 50.7775  <= 61.0443
+28.6427 <= Initial Sober RD[Preg,BC] = 29.2384  <= 42.9641
+140.192 <= Initial Sober RD[Preg,NBC] = 149.653  <= 210.287
+29.0329 <= Initial Sober AUD[Non,BC] = 29.0329  <= 43.5493
+13.5654 <= Initial Sober AUD[Non,NBC] = 16.9709  <= 20.3481
+8.79046 <= Initial Sober AUD[Preg,BC] = 11.4596  <= 13.1857
+43.0248 <= Initial Sober AUD[Preg,NBC] = 44.309  <= 64.5372
+19.6423 <= Initial AUD in Treatment[Non,BC] = 22.7499  <= 29.4634
+7.1658 <= Initial AUD in Treatment[Non,NBC] = 8.9745  <= 10.7487
+0.969983 <= Initial AUD in Treatment[Preg,BC] = 1.1425  <= 1.45497
+4.74757 <= Initial AUD in Treatment[Preg,NBC] = 5.50451  <= 7.12135
+0.07 <= NRD Non to RD Non Fraction[BC] = 0.07  <= 0.15
+0.07 <= NRD Non to RD Non Fraction[NBC] = 0.07  <= 0.15
+0.04 <= NRD Non to Sober NRD Non Fraction[BC] = 0.0491085  <= 0.1
+0.04 <= NRD Non to Sober NRD Non Fraction[NBC] = 0.0422001  <= 0.1
+0.01 <= RD Non to NRD Non Fraction[BC] = 0.2  <= 0.2
+0.01 <= RD Non to NRD Non Fraction[NBC] = 0.2  <= 0.2
+0.03 <= RD Non to AUD Non Fraction[BC] = 0.0301826  <= 0.13
+0.03 <= RD Non to AUD Non Fraction[NBC] = 0.0912588  <= 0.13
+0.02 <= RD Non to Sober RD Non Fraction[BC] = 0.0257856  <= 0.2
+0.02 <= RD Non to Sober RD Non Fraction[NBC] = 0.0233075  <= 0.2
+0.015 <= AUD Non to NRD Non Fraction[BC] = 0.05  <= 0.05
+0.015 <= AUD Non to NRD Non Fraction[NBC] = 0.05  <= 0.05
+0.01 <= AUD Non to RD Non Fraction[BC] = 0.0142815  <= 0.066
+0.01 <= AUD Non to RD Non Fraction[NBC] = 0.037838  <= 0.066
+0.015 <= AUD Non to Sober AUD Non Fraction[BC] = 0.015  <= 0.12
+0.015 <= AUD Non to Sober AUD Non Fraction[NBC] = 0.015  <= 0.12
+0.05 <= Sober NRD Non to NRD Non Fraction[BC] = 0.25  <= 0.25
+0.05 <= Sober NRD Non to NRD Non Fraction[NBC] = 0.156772  <= 0.25
+0.05 <= Sober RD Non to NRD Non Fraction[BC] = 0.2  <= 0.2
+0.05 <= Sober RD Non to NRD Non Fraction[NBC] = 0.2  <= 0.2
+0.07 <= Sober RD Non to RD Non Fraction[BC] = 0.158948  <= 0.2
+0.07 <= Sober RD Non to RD Non Fraction[NBC] = 0.2  <= 0.2
+0.02 <= Sober AUD Non to NRD Non Fraction[BC] = 0.09  <= 0.09
+0.02 <= Sober AUD Non to NRD Non Fraction[NBC] = 0.09  <= 0.09
+0.02 <= Sober AUD Non to RD Non Fraction[BC] = 0.02  <= 0.07
+0.02 <= Sober AUD Non to RD Non Fraction[NBC] = 0.07  <= 0.07
+0.05 <= Sober AUD Non to AUD Non Fraction[BC] = 0.162285  <= 0.3
+0.05 <= Sober AUD Non to AUD Non Fraction[NBC] = 0.3  <= 0.3
+0.2 <= NRD Non Fraction Returning to Drinking After Birth[BC] = 0.449886  <= 0.65
+0.2 <= NRD Non Fraction Returning to Drinking After Birth[NBC] = 0.27  <= 0.65
+0.3 <= RD Non Fraction Returning to Drinking After Birth[BC] = 0.5  <= 0.5
+0.3 <= RD Non Fraction Returning to Drinking After Birth[NBC] = 0.428946  <= 0.5
+0.3 <= AUD Non Fraction Returning to Drinking After Birth[BC] = 0.606619  <= 0.7
+0.3 <= AUD Non Fraction Returning to Drinking After Birth[NBC] = 0.669151  <= 0.7
+0 <= NRD Non Time Spent Sober After Giving Birth[BC] = 0.5  <= 1.75
+0 <= NRD Non Time Spent Sober After Giving Birth[NBC] = 0.5  <= 1.75
+0.25 <= RD Non Time Spent Sober After Giving Birth[BC] = 0.75  <= 0.75
+0.25 <= RD Non Time Spent Sober After Giving Birth[NBC] = 0.75  <= 0.75
+0.25 <= AUD Non Time Spent Sober After Giving Birth[BC] = 0.75  <= 0.75
+0.25 <= AUD Non Time Spent Sober After Giving Birth[NBC] = 0.75  <= 0.75
+0 <= ND NBC to BC Fraction after Giving Birth = 0.85  <= 0.85
+0.7 <= NRD NBC to BC Fraction after Giving Birth = 0.785908  <= 0.85
+0.7 <= RD NBC to BC Fraction after Giving Birth = 0.7  <= 0.85
+0.7 <= AUD NBC to BC Fraction after Giving Birth = 0.85  <= 0.85
+0.7 <= Sober NRD NBC to BC Fraction after Giving Birth = 0.85  <= 0.85
+0.7 <= Sober RD NBC to BC Fraction after Giving Birth = 0.85  <= 0.85
+0.7 <= Sober AUD NBC to BC Fraction after Giving Birth = 0.726385  <= 0.85
+0.01 <= ND BC to NBC Fraction = 0.0458143  <= 0.9
+0.05 <= ND NBC to BC Fraction = 0.0500703  <= 0.9
+0.01 <= NRD BC to NBC Fraction = 0.0997859  <= 0.1
+0.05 <= NRD NBC to BC Fraction = 0.137524  <= 0.2
+0.01 <= RD BC to NBC Fraction = 0.0913437  <= 0.1
+0.05 <= RD NBC to BC Fraction = 0.05  <= 0.2
+0.01 <= AUD BC to NBC Fraction = 0.090409  <= 0.1
+0.05 <= AUD NBC to BC Fraction = 0.05  <= 0.2
+0.01 <= Sober NRD BC to NBC Fraction = 0.0719808  <= 0.15
+0.05 <= Sober NRD NBC to BC Fraction = 0.173735  <= 0.2
+0.01 <= Sober RD BC to NBC Fraction = 0.15  <= 0.15
+0.05 <= Sober RD NBC to BC Fraction = 0.133951  <= 0.2
+0.01 <= Sober AUD BC to NBC Fraction = 0.0848614  <= 0.15
+0.05 <= Sober AUD NBC to BC Fraction = 0.2  <= 0.2
+0 <= NRD Preg to Sober NRD Preg with Delay Initial Correction[BC] = 4.72352  <= 100
+0 <= NRD Preg to Sober NRD Preg with Delay Initial Correction[NBC] = 21.2746  <= 100
+0 <= NRD Preg to Sober NRD Preg Immediately Initial Correction[BC] = 0  <= 100
+0 <= NRD Preg to Sober NRD Preg Immediately Initial Correction[NBC] = 0  <= 100
+0 <= ND Aging or Moving In Uncertainty[BC] = 0.306411  <= 1
+0 <= ND Aging or Moving In Uncertainty[NBC] = 1  <= 1
+0 <= ND Aging or Moving Out Uncertainty[BC] = 0  <= 0.5
+0 <= ND Aging or Moving Out Uncertainty[NBC] = 0.5  <= 0.5
+0 <= ND Non to RD Non Uncertainty[BC] = 0  <= 1
+0 <= ND Non to RD Non Uncertainty[NBC] = 0  <= 1
+0 <= ND Non to NRD Non Uncertainty[BC] = 0  <= 1
+0 <= ND Non to NRD Non Uncertainty[NBC] = 0  <= 1
+0 <= Sober NRD Aging or Moving Out Uncertainty[BC] = 0.5  <= 0.5
+0 <= Sober NRD Aging or Moving Out Uncertainty[NBC] = 0.331858  <= 0.5
+0 <= NRD Aging and Moving In Uncertainty[BC] = 0  <= 0.5
+0 <= NRD Aging and Moving In Uncertainty[NBC] = 0  <= 0.5
+0 <= ESM1 = 0.0547557  <= 1
+0 <= ESM2 = 0.0939474  <= 1
+0 <= ESM3 = 0.0812668  <= 1
+0 <= ESM4 = 0.111898  <= 1
+0 <= ESM5 = 0.0130304  <= 1
+0 <= ESM6 = 0.0133965  <= 1
+0 <= ESM7 = 0.155575  <= 1
+0 <= ESM8 = 0.15006  <= 1
+0 <= ESM9 = 0.0148894  <= 1
+0 <= ESM10 = 0.0172932  <= 1
+0 <= ESM11 = 0.255305  <= 1
+0 <= ESM12 = 0.207315  <= 1
+0 <= ESM13 = 0.0308251  <= 1
+0 <= ESM14 = 0.0322123  <= 1
+0 <= ESM15 = 0.160452  <= 1
+0 <= ESM16 = 0.159921  <= 1
+0 <= ESM17 = 0.255425  <= 1
+0 <= ESM18 = 0.00892354  <= 1
+0 <= ESM19 = 0.0860647  <= 1
+0 <= ESM20 = 0.112232  <= 1
+0 <= ESM21 = 0.11063  <= 1
+0 <= ESM22 = 0.00529458  <= 1
+0 <= ESM23 = 0.136658  <= 1
+0 <= ESM24 = 0.110895  <= 1
+0 <= ESM25 = 0.386124  <= 1
+0 <= ESM26 = 0.0115129  <= 1
+0 <= ESM27 = 0.146732  <= 1
+0 <= ESM28 = 0.218245  <= 1
+0 <= ESM29 = 0.265314  <= 1
+0 <= ESM30 = 0.324206  <= 1
+0 <= ESM31 = 0.14203  <= 1
+0 <= ESM32 = 0.155481  <= 1
